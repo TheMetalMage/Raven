@@ -1,0 +1,4 @@
+date,source_bot,summary,action,reason
+2000-01-03,Example monitor,EXAMPLE DATA - Public advisory matches a monitored topic,relayed-immediately,Safety-relevant and new
+2000-01-03,Example report reader,EXAMPLE DATA - Weekly report reviewed with no change,filed-storage,Routine record; nothing new
+2000-01-04,Example lead,EXAMPLE DATA - Two agents disagree on a maintenance interval,conflict-to-operator,Incompatible claims; operator decides
